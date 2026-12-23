@@ -1,3 +1,7 @@
+> **Unaffiliated test copy.** This is a copy of [vuejs/core](https://github.com/vuejs/core) at commit `132459294e814399d3e9e9f8f0fb8cc5bd30a4e2`,
+> kept by Beamfall only to test [Corvint](https://github.com/beamfall/corvint). Beamfall is not affiliated with or
+> endorsed by the project. Please use the original repository for code, issues and contributions.
+
 # vuejs/core [![npm](https://img.shields.io/npm/v/vue.svg)](https://www.npmjs.com/package/vue) [![build status](https://github.com/vuejs/core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vuejs/core/actions/workflows/ci.yml) [![Download](https://img.shields.io/npm/dm/vue)](https://www.npmjs.com/package/vue)
 
 ## Getting Started
